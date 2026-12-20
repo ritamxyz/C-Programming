@@ -7,6 +7,7 @@ void printHello();
 
 int main() {
     char input;
+    
     printf("Enter 'I' for Indian, 'F' for French, or 'S' for Spanish, 'O' for Others: ");
     scanf(" %c", &input);
 
