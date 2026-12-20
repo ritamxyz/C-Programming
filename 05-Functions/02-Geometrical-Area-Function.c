@@ -32,6 +32,7 @@ int main(){
     printf("Find area of Circle('C'), Square('S'), Rectangle('R'), Triangle('T')\n");
     printf("Enter Choice: ");
     scanf(" %c", &inp);
+    
     if (inp == 'C' || inp == 'c') {
         circle();
     } else if (inp == 'S' || inp == 's') {
