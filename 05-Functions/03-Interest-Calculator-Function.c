@@ -30,6 +30,7 @@ int main(){
     char inp;
     printf("Enter 'C' for Compound Interest or 'S' for Simple Interest: ");
     scanf(" %c", &inp);
+    
     if (inp == 'C' || inp == 'c') {
         getCI();
     } else if (inp == 'S' || inp == 's') {
