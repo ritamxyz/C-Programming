@@ -16,12 +16,14 @@ int getLCM(int x, int y){
 }
 int main(){
     int inp,a,b;
+    
     printf("Type 1 for GCD & 2 for LCM: ");
     scanf("%d", &inp);
     printf("Enter 1st Number: ");
     scanf("%d", &a);
     printf("Enter 2nd Number: ");
     scanf("%d", &b);
+    
     if(a<0){
         a=a*(-1);
     }
