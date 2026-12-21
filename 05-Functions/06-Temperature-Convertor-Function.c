@@ -5,7 +5,6 @@ float toFahrenheit();
 
 int main() {
     char choice;
-    
     printf("Type 'C' to convert TO Celsius, or 'F' to convert TO Fahrenheit: ");
     scanf(" %c", &choice);
     
