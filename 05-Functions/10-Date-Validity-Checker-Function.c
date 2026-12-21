@@ -8,6 +8,7 @@ int main(){
     scanf("%d", &m);
     printf("Enter Year: ");
     scanf("%d", &y);
+    
     checkDate(d, m, y);
     return 0;
 }
