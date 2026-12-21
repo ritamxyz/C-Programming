@@ -4,6 +4,7 @@ int main(){
     float val;
     printf("Enter The Value before GST: ");
     scanf("%f", &val);
+    
     printf("Value after adding GST: %.2f\n", addGST(val));
     return 0;
 }
