@@ -4,6 +4,7 @@ int main(){
     float bs;
     printf("Enter Your Basic Salary: ");
     scanf("%f", &bs);
+    
     getGS(bs);
     return 0;
 }
