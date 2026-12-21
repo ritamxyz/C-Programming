@@ -17,11 +17,13 @@ void analyseNum(int n, int copy, int digits, int sum, int prod, int rev, int cou
             n/=10;
             digits++;
         }
+        
         printf("Analysing the number %d....\n", copy);
         printf("Total no of digits: %d\n", digits);
         printf("Sum of the digits: %d\n", sum);
         printf("Product of the digits: %d\n", prod);
         printf("Reverse of the number: %d\n", rev);
+        
         if(copy==rev){
             printf("%d is a Palindrome Number\n", copy);
         }
