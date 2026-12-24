@@ -18,5 +18,6 @@ int main(){
 
     printf("X = %d\n", x); //6
     printf("*PTR = %d\n", *ptr); //6
+    
     return 0;
 }
