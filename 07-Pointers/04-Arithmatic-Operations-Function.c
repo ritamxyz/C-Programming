@@ -6,7 +6,9 @@ int main(){
     scanf("%d", &a);
     printf("Enter B: ");
     scanf("%d", &b);
+    
     doOpns(&a, &b, &sum, &diff, &prod, &questiont, &rem);
+    
     printf("Sum = %d\n", sum);
     printf("Difference = %d\n", diff);
     printf("Product = %d\n", prod);
