@@ -4,6 +4,7 @@ int main(){
     int n1, n2, n3;
     printf("Enter 3 Numbers\n");
     scanf("%d %d %d", &n1, &n2, &n3);
+    
     sortNums(&n1, &n2, &n3);
     printf("Ascending Order: %d %d %d", n1, n2, n3);
     return 0;
