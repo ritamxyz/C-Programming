@@ -6,8 +6,10 @@ int main(){
     scanf("%d", &base);
     printf("Enter Power Value: ");
     scanf("%d", &power);
+    
     int *ptr = &base;
     int **pptr = &ptr;
+    
     calPower(pptr, power);
     printf("Result = %d", *ptr);
     return 0;
