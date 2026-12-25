@@ -5,7 +5,9 @@ int main(){
     printf("Enter A Number: ");
     scanf("%d", &n);
     org = n;
+    
     reverseNum(&n, &rev);
+    
     printf("\nOriginal Number = %d\n", org);
     printf("Reversed Number = %d\n", rev);
     return 0;
