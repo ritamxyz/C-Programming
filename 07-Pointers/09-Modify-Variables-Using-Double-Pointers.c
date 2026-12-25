@@ -20,6 +20,7 @@ int main(){
     printf("A = %d\nB = %d\n", orgN1, orgN2);
 
     modNums(pptr1, pptr2);
+    
     printf("After modification and swapping...\n");
     printf("A = %d\nB = %d\n", n1, n2);
     return 0;
