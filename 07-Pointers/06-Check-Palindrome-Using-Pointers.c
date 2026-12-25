@@ -15,6 +15,7 @@ int main(){
     return 0;
 }
 char checkPalindrome(int *n, int *rev, int *org){
+    
     while(*n != 0){
         *rev = (*rev)*10 + *n%10;
         *n/=10;
