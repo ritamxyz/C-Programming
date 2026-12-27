@@ -3,6 +3,7 @@ int main(){
     char x;
     printf("Enter a Character: ");
     scanf("%c", &x);
+    
     if(x>='a' && x<='z'){
         printf("Lowercase English Character");
     }else if(x>='A' && x<='Z'){
