@@ -3,6 +3,7 @@ int main(){
     int num;
     printf("Enter a Number to Check: ");
     scanf("%d", &num);
+    
     if(num%2==0){
         printf("Even Number");
     }else{
