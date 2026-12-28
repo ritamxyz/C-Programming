@@ -8,6 +8,7 @@ int main(){
     scanf("%d", &y);
     printf("Operator (+,-,*,/): ");
     scanf(" %c", &op);
+    
     switch (op)
     {
     case '+':
