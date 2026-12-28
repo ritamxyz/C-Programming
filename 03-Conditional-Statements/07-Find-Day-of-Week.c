@@ -3,6 +3,7 @@ int main(){
     int x;
     printf("Enter The Day Number (eg. '1' = Monday): ");
     scanf("%d", &x);
+    
     switch(x){
         case 1: printf("Monday");
             break;
